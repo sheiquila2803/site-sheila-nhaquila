@@ -6,6 +6,10 @@ body{
     background-color: black;
 }
 
+h1{
+    color: black;
+}
+
 .caixa{
     background-color: green;
     font-family: courier;
@@ -39,7 +43,7 @@ a{
 }
 
 .card:hover{
-    background-color: rgba(205, 226, 43, 0.682);
+    background-color: rgba(205, 226, 43, 0.899);
 }
 
 .card{
