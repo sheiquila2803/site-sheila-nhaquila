@@ -50,7 +50,7 @@ a{
     background-color: rgba(8, 74, 8, 0.832);
     width: 300px;
     height: 650px;
-    border-radius: 25px;
+    border-radius: 30px;
     border: solid rgba(172, 255, 47, 0.663) 2px;
     text-align: center;
     font-family: courier;
@@ -78,6 +78,7 @@ a{
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     margin-bottom: 20px;
+   
 }
 
 .neto{
