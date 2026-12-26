@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu site</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
   <div> 
@@ -111,7 +112,31 @@
 
 
  </div>
-    
+
+   
+    <div class="recomendador">
+
+         <p>Descobre o teu próximo filme!</p>
+
+         <p>Que tipo de filme procuras?</p>
+
+     <select id="tipo">
+        <option value="">Escolhe uma categoria</option>
+        <option value="acao">Ação</option>
+        <option value="animacao">Animação</option>
+        <option value="biblico">Bíblico / Histórico</option>
+    </select>
+
+        <br>
+        <br>
+
+        <button onclick="recomendarFilme()">Recomendar</button>
+
+    <p id="resultado"></p>
+
+    </div>
+```
+
 
 </body>
 </html>
