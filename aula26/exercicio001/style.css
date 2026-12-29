@@ -2,13 +2,9 @@
 body{
     max-width: 1280px;
     margin: auto;
-    background-color: white;
     background-color: black;
 }
 
-h1{
-    color: black;
-}
 
 .caixa{
     background-color: green;
@@ -172,3 +168,36 @@ button{
         width: 90%;
     }
 } 
+
+h1{
+    color: white;
+}
+
+
+.titulo{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(3, 146, 3);
+}
+
+.recomendador{
+    background-color: rgba(255, 255, 255, 0.742);
+    border-radius: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+}
+
+.info{
+    margin-left: 10px;
+}
+
+.btt{
+    width: 600px;
+    font-family: 'Courier New', Courier, monospace;
+    margin: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+

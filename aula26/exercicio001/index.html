@@ -113,29 +113,53 @@
 
  </div>
 
-   
+        <br>
+        <br>
+        <hr>
+
+  
+
+
+
+
+
+      <div class="titulo">
+            <h1> Descobre o teu próximo filme!</h1>
+
+            <div class="links">
+            <a href="https://www.google.com" >home </a>
+            <a href=""> Gêneros</a>
+            <a href=""> contactos</a>
+            </div>
+
+      </div>
+
     <div class="recomendador">
+     <div class="info">
+             <h3>Que tipo de filme procuras?</h3>
 
-         <p>Descobre o teu próximo filme!</p>
+                <select id="tipo">
+                    <option value="">Escolhe uma categoria</option>
+                    <option value="acao">Ação</option>
+                    <option value="animacao">Animação</option>
+                    <option value="biblico">Bíblico / Histórico</option>
+                </select>
+            <br>
+            <br>
+        
+           <button onclick="recomendarFilme()" class="btt">Recomendar</button>
 
-         <p>Que tipo de filme procuras?</p>
-
-     <select id="tipo">
-        <option value="">Escolhe uma categoria</option>
-        <option value="acao">Ação</option>
-        <option value="animacao">Animação</option>
-        <option value="biblico">Bíblico / Histórico</option>
-    </select>
-
-        <br>
-        <br>
-
-        <button onclick="recomendarFilme()">Recomendar</button>
-
-    <p id="resultado"></p>
+            <p id="resultado"></p>
+    
+     </div>
 
     </div>
-```
+
+
+
+
+    
+
 
 
 </body>

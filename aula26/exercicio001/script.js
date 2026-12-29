@@ -7,6 +7,7 @@ function recomendarFilme() {
     if (tipo == "acao") {
 
         resultado.innerHTML = "Recomendamos: Vingadores: Guerra Infinita e Homem de Aço!";
+                                
 
     } else if (tipo == "animacao") {
 
