@@ -24,6 +24,7 @@ a{
     width: 400px;
     padding: 15px;
     margin: auto; 
+    margin-bottom: 15px;
 }
 
 a{
@@ -178,7 +179,9 @@ h1{
 .titulo{
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
-    background-color: rgb(3, 146, 3);
+     border-radius: 10px;
+    border-top: 4px solid green;
+    border-bottom: 4px solid green;
 }
 
 .recomendador{
@@ -199,7 +202,6 @@ h1{
     font-family: 'Courier New', Courier, monospace;
     margin: auto;
     display: block;
-    margin-bottom: 10px;
 }
 
 
