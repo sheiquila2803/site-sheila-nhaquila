@@ -168,6 +168,10 @@ button{
     .links {
         width: 90%;
     }
+
+    .btt {
+    width: 300px;
+    }
 } 
 
 h1{
