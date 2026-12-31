@@ -202,10 +202,12 @@ h1{
 }
 
 .btt{
-    width: 600px;
     font-family: 'Courier New', Courier, monospace;
     margin: auto;
     display: block;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
 }
 
 
