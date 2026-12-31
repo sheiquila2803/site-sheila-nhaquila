@@ -8,7 +8,7 @@ Site desenvolvido na UC02833 do curso de Técnico de Desenvolvimento de Software
 - JavaScript
 
 ## Ver o site
-(link do site)
+(https://sheiquila2803.github.io/site-sheila-nhaquila/)
 
 ## Autor
 Sheila Nhaquila, 10.º C
