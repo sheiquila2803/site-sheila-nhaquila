@@ -1,0 +1,221 @@
+
+body{
+    max-width: 1280px;
+    margin: auto;
+    background-color: black;
+}
+
+
+.caixa{
+    background-color: green;
+    font-family: courier;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.links{
+    border:solid white 2px ;
+    border-radius: 30px;
+    width: 400px;
+    padding: 15px;
+    margin: auto; 
+    margin-bottom: 15px;
+}
+
+a{
+    color: white;
+}
+
+.caixa-mãe1{display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+    padding: 2px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card:hover{
+    background-color: rgba(205, 226, 43, 0.899);
+}
+
+.card{
+    background-color: rgba(8, 74, 8, 0.832);
+    width: 300px;
+    height: 650px;
+    border-radius: 30px;
+    border: solid rgba(172, 255, 47, 0.663) 2px;
+    text-align: center;
+    font-family: courier;
+    margin-top: 50px;
+}
+
+.card img {
+    width: 300px;
+    height: 400px;
+}
+.caixa-mãe2{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+    padding: 2px;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.copy {
+    background-color: green;
+    margin-top: 0;
+    padding: 5px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+   
+}
+
+.neto{
+    background-color: black;
+   text-align: center;
+   font-family: 'Courier New', Courier, monospace;
+}
+
+.neto img{
+    border: solid green;
+    border-radius: 15px;
+    width: 400px;
+    height: auto;
+}
+
+h3{
+    color: white;
+}
+
+p{
+    color: white;
+}
+
+
+.link{
+    background-color: green;
+}
+
+
+button{
+    border-radius: 15px;
+    background-color: green;
+    margin-bottom: 5px;
+    height: 50px;
+    width: 100px;
+}
+
+.barra{
+    background-color: black;
+    height: 15px;
+
+}
+
+@media screen and (min-width: 801px) {
+
+
+
+    .card {
+        border: solid rgb(0, 255, 0);
+        background-color: rgba(0, 255, 0, 0.25);
+        width: 300px;
+        border-radius: 20px;
+    }
+
+    .card:hover {
+        border: solid rgb(255, 255, 0);
+        background-color: rgba(255, 255, 0, 0.75);
+    }
+
+    .links {
+        width: 50%;
+    }
+} 
+
+
+@media screen and (max-width: 800px) {
+
+
+    .caixa-mãe1{ flex-direction: column;
+        text-align: center;
+
+    }
+    
+    .caixa-mãe2{ flex-direction: column;
+        text-align: center;
+
+    }
+    .card {
+        border: solid rgb(255, 0, 0);
+        background-color: rgba(255, 0, 0, 0.25);
+        width: 300px;
+        border-radius: 0px;
+    }
+
+    .card:hover {
+        border: solid rgb(255, 255, 0);
+        background-color: rgba(255, 255, 0, 0.75);
+    }
+
+    .links {
+        width: 90%;
+    }
+
+    .btt {
+    width: 300px;
+    }
+} 
+
+h1{
+    color: white;
+}
+
+
+
+.titulo{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+     border-radius: 10px;
+    border-top: 4px solid green;
+    border-bottom: 4px solid green;
+}
+
+.recomendador{
+    background-color: rgba(255, 255, 255, 0.742);
+    border-radius: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+}
+
+.info{
+    margin-left: 10px;
+}
+
+.btt{
+    width: 600px;
+    font-family: 'Courier New', Courier, monospace;
+    margin: auto;
+    display: block;
+}
+
+
+.sobre{
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border-top: 4px solid green;
+    
+}
